@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Fraunces, Inter } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import { SmoothScrollProvider } from "@/components/layout/SmoothScrollProvider";
 import { Header } from "@/components/layout/Header";
 import { Preloader } from "@/components/layout/Preloader";
@@ -54,6 +55,7 @@ export default function RootLayout({
           <Header />
           <main id="main">{children}</main>
         </SmoothScrollProvider>
+        <Analytics />
       </body>
     </html>
   );
