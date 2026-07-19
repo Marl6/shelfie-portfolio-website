@@ -23,6 +23,12 @@
     scroll-behavior: auto !important;
   }
 
+  html,
+  body {
+    overflow-x: hidden; /* fallback for iOS Safari < 16 */
+    overflow-x: clip;
+  }
+
   body {
     background-color: var(--canvas);
     color: var(--ink);

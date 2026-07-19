@@ -11,6 +11,7 @@ const config: Config = {
         "terracotta-soft": "#C67F66",
         muted: "#6B6862",
         hairline: "#E4E1DA",
+        hotpink: "#FF69B4",
       },
       fontFamily: {
         serif: ["var(--font-serif)", "Georgia", "serif"],
